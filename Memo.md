@@ -5,7 +5,13 @@
 
 # Spell関連
 
-# Effect関係
+# Effect関連
+
+### オフセット
+* particle_offset: 0,0,0 のような形でパーティクルのぶれを纏めて設定できる
+* particle_offsetはもともと0.3が設定されている
+* particle_sizeでパーティクルの大きさ設定できる(補完やリファレンスにない)
+* particle_speedでパーティクルの速度を設定できる(補完やリファレンスはspeedという間違ったものを出してくる<-???)
 
 # Variable関連
 
