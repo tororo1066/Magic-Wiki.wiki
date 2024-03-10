@@ -16,6 +16,8 @@ asynchronous: falseにしないと動かない
 * particle_sizeでパーティクルの大きさ設定できる(補完やリファレンスにない)
 * particle_speedでパーティクルの速度を設定できる(補完やリファレンスは間違ったものを出してくる<-???)
 
+### other
+hit_blockedをeffectsに入れると盾で防いだ時にパーティクルを出せる？(不明)
 # Variable関連
 
 ### ModifyVariable
