@@ -7,6 +7,9 @@
 
 # Effect関連
 
+### Explode
+asynchronous: falseにしないと動かない
+
 ### オフセット
 * particle_offset: 0,0,0 のような形でパーティクルのぶれを纏めて設定できる
 * particle_offsetはもともと0.3が設定されている
