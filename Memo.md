@@ -5,6 +5,15 @@
 
 # Spell関連
 
+### Parameters
+* triggerは
+```yaml
+triggers: kill
+triggers:
+  - kill
+```
+どちらでも指定できる
+
 # Effect関連
 
 ### Explode
